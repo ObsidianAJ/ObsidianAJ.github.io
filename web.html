@@ -1,23 +1,378 @@
-<!doctype html><html lang="en" class="chameleon chameleon-html"><head><title>AP Classroom</title><meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><style>html {
-        display: none;
-      }</style><script>// this is some frame busting code to prevent malicious website from being able to embed our website in an iframe
-      if (self == top) {
-        document.documentElement.style.display = 'block';
-      } else {
-        top.location = self.location;
-      }</script><script id="cb_kiwi_embed" src="//kiwi.collegeboard.org/embed.js" async></script><link rel="shortcut icon" href="/external/images/favicon_0.ico" type="image/vnd.microsoft.icon"/><link href="https://fonts.googleapis.com/css?family=Roboto:300,400,500|Roboto+Slab:300,400,700" rel="stylesheet"/><script defer="defer" src="/runtime.fa57040202a8fbec1fa2.js"></script><script defer="defer" src="/commonStyles.ee06b853dce9830d3645.js"></script><script defer="defer" src="/npm.lodash-1cdde194.cf20031fe5d32f7569c8.js"></script><script defer="defer" src="/npm.lodash-64944979.5b7678413ac769967190.js"></script><script defer="defer" src="/npm.lodash-fcf017cf.a09f2d57be80878587ef.js"></script><script defer="defer" src="/npm.lodash-42f213d7.f0ac1fac0de71fedb500.js"></script><script defer="defer" src="/npm.lodash-367add7d.da62f693192c7a86cb1c.js"></script><script defer="defer" src="/npm.mui.634695ea57b6054cc108.js"></script><script defer="defer" src="/npm.lodash-es.e06070c088a6ee604e09.js"></script><script defer="defer" src="/npm.react-dom.d0f4b1abe9664719552d.js"></script><script defer="defer" src="/npm.redux-form.850a6e5c31fa2ab75468.js"></script><script defer="defer" src="/npm.dayjs.4b059d9f7ab0f847e649.js"></script><script defer="defer" src="/npm.grafana.8471d11e8323def0658c.js"></script><script defer="defer" src="/npm.opentelemetry.1f65d1267fea617e832b.js"></script><script defer="defer" src="/npm.axios.80262782dabbf405a0b2.js"></script><script defer="defer" src="/npm.popperjs.f8b95e9d33a3a0a5b5d2.js"></script><script defer="defer" src="/npm.apollo-client.93acda4fc193b6bc65cc.js"></script><script defer="defer" src="/npm.react-router.4515d72c24d55f603bda.js"></script><script defer="defer" src="/npm.graphql.4a3cc16256edb1c02370.js"></script><script defer="defer" src="/npm.history.e30757066668a272d79c.js"></script><script defer="defer" src="/npm.redux-persist.88d9b43f4dc98eae22fd.js"></script><script defer="defer" src="/npm.emotion.a0b69c44cb70bd5f685f.js"></script><script defer="defer" src="/npm.react-redux.8065e7445af7244382cd.js"></script><script defer="defer" src="/npm.react-custom-scrollbars.d23f02423778d0def9fe.js"></script><script defer="defer" src="/npm.redux-saga.25e65fea9bd9a676a699.js"></script><script defer="defer" src="/npm.floating-ui.4f39e0a334e207a965e1.js"></script><script defer="defer" src="/npm.redux.3ddd5448fb2c4480c820.js"></script><script defer="defer" src="/npm.react-toastify.24c70a23d34e272617cd.js"></script><script defer="defer" src="/npm.create-react-class.f63713c83d8565ce5af7.js"></script><script defer="defer" src="/npm.ua-parser-js.d200342688390f245fe2.js"></script><script defer="defer" src="/npm.tabbable.5c9fb67a88666dc5c789.js"></script><script defer="defer" src="/npm.react-responsive.8f19b3b089b2d2abf464.js"></script><script defer="defer" src="/npm.react-apollo.8d0d9d28d996253caec5.js"></script><script defer="defer" src="/npm.platform.a7ebda3d3ffb850349ee.js"></script><script defer="defer" src="/npm.downshift.729a177186f939b2b7bc.js"></script><script defer="defer" src="/bundle-d5642c94.7b8521cc1d890474adf5.js"></script><script defer="defer" src="/bundle-6cbd8c42.f8a4b632efe41e5e84ae.js"></script><script defer="defer" src="/bundle-b6689a81.64321117926276353732.js"></script><script defer="defer" src="/bundle-00467479.25d8dc9f5793b294f897.js"></script><script defer="defer" src="/bundle-a60b0012.546d5f003bac2b6d223f.js"></script><script defer="defer" src="/bundle-e5ac7edc.b02185109602d4202b10.js"></script><script defer="defer" src="/bundle-441fdca1.32a71d34905ff671013b.js"></script><script defer="defer" src="/bundle-d2d0852c.759c9a3ceedb2c468fa2.js"></script><script defer="defer" src="/bundle-d5b2b982.c8ccfbfa4e5719205078.js"></script><script defer="defer" src="/bundle-631b3737.6fc915cc426b8969f296.js"></script><script defer="defer" src="/bundle-ec39a604.286e82abd32913d49b6f.js"></script><script defer="defer" src="/bundle-3a03b3a5.2e338ee14a86f850849d.js"></script><script defer="defer" src="/bundle-2a9f0908.801fb198e37046af74b5.js"></script><script defer="defer" src="/bundle-0f197813.412d5cb78b32f96d3233.js"></script><script defer="defer" src="/bundle-115c69cd.b2f9a339a24fb8c00a4e.js"></script><script defer="defer" src="/bundle-ac194e01.722bd2c83e950d7a2cdf.js"></script><script defer="defer" src="/bundle-2fc19311.be3540f1d003f442783e.js"></script><script defer="defer" src="/bundle-2a91f94c.85eb30c503422a492e4b.js"></script><script defer="defer" src="/bundle-55bccb93.fab06a831c08cdf1cdc7.js"></script><script defer="defer" src="/bundle-e47a8772.46d150d8c1f62b749426.js"></script><script defer="defer" src="/bundle-d4c23eb2.619921ba274fca696038.js"></script><script defer="defer" src="/bundle-ed255d00.68663a48e0d682fb4a9e.js"></script><script defer="defer" src="/bundle-e207507a.b3f1cb3925cd029de447.js"></script><script defer="defer" src="/bundle-33235a1a.0d2793092d0d337c1ed2.js"></script><script defer="defer" src="/bundle-feb84a50.dcc2851bc72319b66ff5.js"></script><script defer="defer" src="/bundle-9a8b795a.a9d30fdca409a6fe64c6.js"></script><script defer="defer" src="/bundle-cdd60c62.67b815d822b5305a563a.js"></script><script defer="defer" src="/learnosity.6b90ffcca6360b088ef7.js"></script><script defer="defer" src="/cookieShredder.50f38654faf3e349b816.js"></script><link href="/css/commonStyles.6a3ab561ec4bab08b663c29bf574f9c4.css" rel="stylesheet"><link href="/css/learnosity.css?82b6c88c52a86d16fa97bf8298dc7480" rel="stylesheet"></head><body class="chameleon-body"><div id="root"></div><div id="modal"></div><div id="autocomplete"></div><script>this.cb = this.cb || {};
-      cb.core = cb.core || {};
-      cb.core.utils = cb.core.utils || {};
-      cb.core.utils.DeploymentProfile = {
-        iam: {
-          appId: 366,
-          requiresLogin: false,
-          sessionCheck: true,
-          aws: {
-            cbAWSDomains: [],
-          },
-        },
-        dataProtector: {
-          protectionEnabled: true,
-        },
-      };</script><script src="//cdn.split.io/sdk/split-10.27.0.min.js"></script><script defer="defer" src="//athena.fed-prod.collegeboard.org/2.2.0/cbw-widgets.min.js"></script><script src="//authorapi.learnosity.com?v2025.2.LTS"></script><script src="//items-va.learnosity.com?v2025.2.LTS"></script><script src="//assess-va.learnosity.com?v2025.2.LTS"></script><script src="//reports-va.learnosity.com?v2025.2.LTS"></script><script src="//fast.wistia.com/assets/external/E-v1.js" async></script></body></html>
+<head>
+		<meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<link rel="icon" type="image/x-icon" href="/common/images/frontline/favicons/favicon.ico">    <script type="text/javascript" src="/common/js/Teams.js?last_mod=1285002647072"></script>
+    <script type="text/javascript" src="/common/js/teams-navigation.js?last_mod=12850026470657"></script>
+    <script type="text/javascript" src="/common/js/rcMenu.js?last_mod=1285002647003"></script>
+    <script type="text/javascript" src="/common/js/resizesensor.js?last_mod=1285002647258"></script>
+    <script type="text/javascript" src="/common/js/StudentTranscript.js?last_mod=1285002647003"></script>
+    <script type="text/javascript" src="/common/js/accountSelector.js?last_mod=1285002647009"></script>
+    <script type="text/javascript" src="/common/js/NodeWrapper.js?last_mod=1285002647003"></script>
+    <script type="text/javascript" src="/common/js/TeamsTest.js?last_mod=1285002647003"></script>
+    <script type="text/javascript" src="/common/js/scrollsorttable.js?last_mod=12850026472655"></script>
+    <script type="text/javascript" src="/common/js/smartgui.js?last_mod=1285002647004"></script>
+    <script type="text/javascript" src="/common/js/SectionGrading.js?last_mod=1285002647019"></script>
+    <script type="text/javascript" src="/common/js/focus.js?last_mod=1285002647004"></script>
+    <script type="text/javascript" src="/common/js/calendar.js?last_mod=1285002647004"></script>
+    <script type="text/javascript" src="/common/js/StudentListOfTranscriptRecordsObjDef.js?last_mod=1285002647003"></script>
+    <script type="text/javascript" src="/common/js/eventCalendar.js?last_mod=1285002647003"></script>
+    <script type="text/javascript" src="/common/js/jsonrpc.js?last_mod=1285002647003"></script>
+    <script type="text/javascript" src="/common/js/syncscroll.js?last_mod=1285002647004"></script>
+    <script type="text/javascript" src="/common/js/ComboBox.js?last_mod=1780085882000"></script>
+    <script type="text/javascript" src="/common/js/dom-drag.js?last_mod=1285002647009"></script>
+    <script type="text/javascript" src="/common/js/tree_format.js?last_mod=1285002647006"></script>
+    <script type="text/javascript" src="/common/js/cooltreepro.js?last_mod=12850026470172"></script>
+    <script type="text/javascript" src="/common/js/PositionSelector.js?last_mod=1285002647003"></script>
+    <script type="text/javascript" src="/common/js/tabControl.js?last_mod=1285002647003"></script>
+    <script type="text/javascript" src="/common/js/Hover.js?last_mod=1285002647003"></script>
+    <script type="text/javascript" src="/common/js/xgrid.js?last_mod=1285002647170"></script>
+    <script type="text/javascript" src="/common/js/ListBox.js?last_mod=1285002647003"></script>
+    <script type="text/javascript" src="/common/js/debug.js?last_mod=1285002647003"></script>
+    <script type="text/javascript" src="/common/js/simpletable.js?last_mod=1285002647003"></script>
+    <script type="text/javascript" src="/common/js/hotkey.js?last_mod=1285002647003"></script>
+    <script type="text/javascript" src="/common/js/MultiSelectTable.js?last_mod=1285002647003"></script>
+    <script type="text/javascript" src="/common/js/menuDropdown.js?last_mod=1285002647003"></script>
+    <script type="text/javascript" src="/common/js/toggler.js?last_mod=1285002647003"></script>
+    <script type="text/javascript" src="/common/js/columnsConfigurator.js?last_mod=1285002647025"></script><script src="/common/js/yui/yahoo-dom-event.js"></script><script src="/common/js/yui/animation-min.js"></script><script src="/common/js/yui/dragdrop-min.js"></script><link rel="stylesheet" type="text/css" href="/common/css/columnsConfigurator.css">
+    <script type="text/javascript" src="/common/js/jquery/jquery.js?last_mod=1285002647006"></script>
+    <script type="text/javascript" src="/common/js/jquery/jquery-ui.min.js?last_mod=1285002647006"></script>
+    <script type="text/javascript" src="/common/js/jquery/jquery.cookie.js?last_mod=1285002647004"></script>
+    <script type="text/javascript" src="/common/js/jquery/jquery.hotkeys.js?last_mod=1285002647004"></script>
+    <script type="text/javascript" src="/common/js/jquery/jquery.teams-util.js?last_mod=1285002647006"></script>
+    <script type="text/javascript" src="/common/js/jquery/jquery.throttle.debounce.min.js?last_mod=1285002647005"></script>
+    <script type="text/javascript" src="/common/js/jquery/jquery.mousewheel.min.js?last_mod=1285002647006"></script>
+    <script type="text/javascript" src="/common/js/jquery/jquery.selectmultiple.js?last_mod=1285002647012"></script>
+    <script type="text/javascript" src="/common/js/jquery/jquery.quicksearch.js?last_mod=1285002647006"></script>
+    <script type="text/javascript" src="/common/js/jquery/jquery.toTop.min.js?last_mod=1285002647006"></script>
+    <script type="text/javascript" src="/common/js/workbench/teams-workbench.js?last_mod=1285002647049"></script>
+    <script type="text/javascript" src="/common/js/blockui/blockui.min.js?last_mod=1285002647006"></script>
+    <script type="text/javascript" src="/common/js/blockui/teams-blockui.js?last_mod=1286002648934"></script>
+    <script type="text/javascript" src="/common/js/payeezy_v3.2.js?last_mod=1285002640055"></script>
+    <script type="text/javascript" src="/common/js/GridTag.js?last_mod=2"></script>
+    <script type="text/javascript" src="/common/js/time.js?last_mod=1285002647004"></script>
+    <script type="text/javascript" src="/common/js/sniffer.js?last_mod=1285002647007"></script>
+    <script type="text/javascript" src="/common/js/Mock.js?last_mod=1285002647003"></script>
+    <script type="text/javascript" src="/common/js/StudentGrading.js?last_mod=1285002647011"></script>
+    <script type="text/javascript" src="/common/js/stringbuilder.js?last_mod=1285002647003"></script>
+    <script type="text/javascript" src="/common/js/htmlarea.js?last_mod=1285002647005"></script><script src="/common/js/htmlAreaDialog.js"></script><script src="/common/js/htmlAreaPopupwin.js"></script><script src="/common/js/htmlAreaEnglish.js"></script><style type="text/css">@import url(/common/js/../css/htmlarea.css);</style>
+    <script type="text/javascript" src="/common/js/htmlAreaEnglish.js?last_mod=1285002647003"></script>
+    <script type="text/javascript" src="/common/js/htmlAreaDialog.js?last_mod=1285002647003"></script>
+    <script type="text/javascript" src="/common/js/htmlAreaPopupwin.js?last_mod=1285002647003"></script>
+    <script type="text/javascript" src="/common/js/udm-custom.js?last_mod=1285002647003"></script>
+    <script type="text/javascript" src="/common/js/udm-control.js?last_mod=1285002647004"></script>
+    <script type="text/javascript" src="/common/js/udm-mod-keyboard.js?last_mod=1285002647003"></script>
+    <script type="text/javascript" src="/common/js/udm-dom.js?last_mod=1285002647003"></script>
+    <script type="text/javascript" src="/common/js/lang/calendar-en.js?last_mod=1285002647003"></script>
+    <script type="text/javascript" src="/common/js/webSafeColorPicker.js?last_mod=1285002647004"></script>
+    <script type="text/javascript" src="/common/js/browser-zoom-detect.js?last_mod=1285002647004"></script>
+    <script type="text/javascript" src="/common/js/teams-components-fix.js?last_mod=1285002641036"></script>
+    <script type="text/javascript" src="/common/js/hidden-combo-width-fix.js?last_mod=1285002647004"></script>
+    <script type="text/javascript" src="/common/js/global-hooks.js?last_mod=1285002647013"></script>
+    <script type="text/javascript" src="/common/js/myWorkflowSummaryDashboardWidget.js?last_mod=3"></script>
+    <script type="text/javascript" src="/common/js/navbar.js?last_mod=7"></script>
+    <script type="text/javascript" src="/common/js/workbench/jquery.autocomplete.js?last_mod=1285002647007"></script>
+    <script type="text/javascript" src="/common/js/cooltreepro-filter.js?last_mod=1285002647005"></script>
+    <script type="text/javascript" src="/common/js/TeamsAssistiveTechnology.js?last_mod=1285002647004"></script>
+    <script type="text/javascript" src="/common/js/typeahead.js?last_mod=1285002647004"></script>
+    <script type="text/javascript" src="/common/js/sste/colresizable.js?last_mod=1467036088033"></script><style type="text/css">  /*.JColResizer{table-layout:fixed;} .JColResizer > tbody > tr > td, .JColResizer > tbody > tr > th{overflow:hidden; padding-left:0!important; padding-right:0!important;} */ .JCLRgrips{ height:0px; position:relative;} .JCLRgrip{margin-left:-8px; position:absolute; } .JCLRgrip .JColResizer{position:absolute;background-color:red;filter:alpha(opacity=1);opacity:0;width:8px;height:100%;cursor: col-resize;top:0px} .JCLRLastGrip{position:absolute; width:1px; } .JCLRgripDrag{ border-right:1px dotted black;	} .JCLRFlex{width:auto!important;} .JCLRgrip.JCLRdisabledGrip .JColResizer{cursor:default; display:none;}</style>
+    <script type="text/javascript" src="/common/js/sste/dragtable.js?last_mod=1467036088037"></script>
+    <script type="text/javascript" src="/common/js/sste/dd-menu.js?last_mod=1467036088039"></script>
+    <script type="text/javascript" src="/common/js/sste/moment.min.js?last_mod=1467036089123"></script>
+    <script type="text/javascript" src="/common/js/sste/watch.min.js?last_mod=1467036088024"></script>
+    <script type="text/javascript" src="/common/js/tabs/tabs-more.js?last_mod=1489652666104"></script>
+    <script type="text/javascript" src="/common/js/jquery/jquery-extresizable.min.js?last_mod=1520037019137"></script>
+    <script type="text/javascript" src="/common/js/split-pane.js?last_mod=1520037019147"></script>
+    <script type="text/javascript" src="/common/js/dropzone.js?last_mod=1525763964005"></script>
+    <script type="text/javascript" src="/common/js/teams-ddattach.js?last_mod=1776100800000"></script>
+    <script type="text/javascript" src="/common/js/ckeditor/ckeditor.js?last_mod=2"></script><style>.cke{visibility:hidden;}</style>
+
+<script type="text/javascript">
+
+function releaseAllEvents() {
+    var el;
+    var val = document.getElementsByTagName("*");
+    for (var d = val.length;d--;) {
+        el = val[d];
+        var a = el.attributes, i, l, n;
+			  if (a) {
+			    l = a.length;
+			    for (i = 0; i < l; i += 1) {
+			      n = a[i].name;
+			      if (typeof el[n] === 'function') {
+			        el[n] = null;
+			      }
+			    }
+			  }
+    }
+    el = null;
+
+}
+
+var ie = document.all;
+
+function initAll() {
+audioEye();		
+TeamsBlockUI.updateTimeout(60000);
+
+    teams.debug('initJSON()');
+    initJSON();    defaultStatus=document.title;
+    teams.debug('comboBoxInit()');
+    if (window.comboBoxInit) {
+        comboBoxInit();
+    }
+    teams.debug('listboxInit()');
+    if (window.listboxInit) {
+        listboxInit();
+    }
+    teams.debug('menuBarInit()');
+    if (window.menuBarInit) {
+        menuBarInit();
+    }
+    teams.debug('hotKeyInit()');
+    if (window.hotKeyInit) {
+        hotKeyInit();
+    }
+    teams.debug('eventCalendarInit()');
+    if (window.eventCalendarInit) {
+        eventCalendarInit();
+    }
+    teams.debug('initAllXgrids()');
+    if (xgrid) {
+        xgrid.initAllXgrids();
+    }
+    teams.debug('onInit()');
+    if (window.onInit) {
+        onInit();
+    }
+
+
+    teams.debug('focusInit()');
+    if (window.focusInit) {
+        focusInit();
+    }
+    teams.debug('resizeOnLoad()');
+    resizeOnLoad();
+    teams.debug('initRCMenus()');
+    if (window.initRCMenus) {
+        initRCMenus();
+    }
+    document.initMultiSelectTable = initMultiSelectTable;
+    document.initMultiSelectTable();
+    registerHotKey(true,'G');
+    registerHotKey(true,'D');
+    registerHotKey(true,'U');
+    registerHotKey(true,'M');
+
+    teams.debug('initSmartGui...');
+    if((typeof remote != 'undefined') && (typeof remote.setupSmartGuiObjects != 'undefined'))
+    {
+      clientObjectManager = new ClientObjectManager();
+    }
+    teams.debug('finished initAll()');
+
+    if (typeof logLatency != 'undefined') {
+      logLatency();
+    }}
+
+function audioEye(){
+	try{
+			teams.debug('AudioEye enable calling window.sidekick.audioeye()');
+			window.sidekick.audioeye();
+	
+	}catch(e){
+		teams.debug('Error while loading audioeye() ' + e);
+	}
+}
+
+function resizeOnLoad() {
+    var isIE = ( (navigator.userAgent.toLowerCase().indexOf("msie") != -1) && (navigator.userAgent.toLowerCase().indexOf("opera") == -1) );
+    if (isIE) {       // to correct for ie 'moving' things
+        function pause() {    // actually resizes then pauses //
+            window.resizeBy(-1, 0);
+            myTimer=setTimeout("whatToDo()",1);
+        }
+    }
+}
+
+function whatToDo() {   // resizes back to original size //
+    window.resizeBy(1, 0);
+}
+
+function toggleSubNav() {
+    toggleStyleDisplay( subNavigationTab );
+    toggleStyleDisplay( subNavigation );
+    repositionSubNavToggle();
+}
+
+function repositionSubNavToggle() {
+    if ( subNavigationTab.currentStyle.display == "none" ) {
+        debug( "repositionSubNavToggle(): moving down" );
+        subNavToggle.style.posTop += 15;
+    } else {
+        debug( "repositionSubNavToggle(): moving up" );
+        subNavToggle.style.posTop -= 15;
+    }
+}
+
+function toggleStyleDisplay( node ) {
+    debug( "toggleStyleDisplay( node{ id:" + node.id + "} )" );
+    debug( node.currentStyle.display );
+    if ( node.currentStyle.display == "none" ) {
+        node.runtimeStyle.display = "block";
+    } else {
+        node.runtimeStyle.display = "none";
+    }
+}
+
+DEBUG = "debug";
+WARN = "warn";
+
+DEBUG_LEVEL = ""
+
+function debug( message ) {
+    switch ( DEBUG_LEVEL ) {
+    case DEBUG:
+        alert( "DEBUG: " + message );
+        break;
+    }
+}
+
+
+
+function initJSON() {
+    try {
+        jsonrpc = new JSONRpcClient("/common/JSON-RPC");
+        remote = jsonrpc.SmartPage;
+        errorHandler = jsonrpc.errorHandler;
+    } catch (e) {
+        alert(e);
+    }
+}
+</script>
+<!-- Styles -->
+<link rel="stylesheet" href="https://sidekick.uitools.frontlineeducation.com/sidekick.css" media="screen" charset="utf-8">  <link href="/common/css/sidekick/teams-sidekick.css?last_mod=1285002647032" rel="stylesheet" type="text/css" media="screen">  <link href="/common/css/Teams.css?last_mod=1780085882000" rel="stylesheet" type="text/css" media="screen">  <link href="/common/css/grading.css?last_mod=1285002658034" rel="stylesheet" type="text/css" media="screen">  <link href="/common/css/printStyle.css?last_mod=1285002647013" rel="stylesheet" type="text/css" media="screen">  <link href="/common/css/TeamsPrint.css?last_mod=1285002647022" rel="stylesheet" type="text/css" media="print">  <link href="/common/css/htmlarea.css?last_mod=1285002647003" rel="stylesheet" type="text/css" media="screen">  <link href="/common/css/udm-style.css?last_mod=1285002647003" rel="stylesheet" type="text/css" media="screen">  <link href="/common/css/systemIcons.css?last_mod=1427728373" rel="stylesheet" type="text/css" media="screen">  <link href="/common/css/teams-base.css?last_mod=1427728382" rel="stylesheet" type="text/css" media="screen">  <link href="/common/css/teams-responsive.css?last_mod=1427728373" rel="stylesheet" type="text/css" media="screen">  <link href="/common/css/font-awesome/css/font-awesome.min.css?last_mod=1427728372" rel="stylesheet" type="text/css" media="screen">  <link href="/common/css/materialdesignicons/css/materialdesignicons.min.css?last_mod=1427728372" rel="stylesheet" type="text/css" media="screen">  <link href="/common/css/teams-clean.css?last_mod=1427728449" rel="stylesheet" type="text/css" media="screen">  <link href="/common/css/jquery/jquery-ui.css?last_mod=1285002647004" rel="stylesheet" type="text/css" media="screen">  <link href="/common/css/jquery/jquery.selectmultiple.css?last_mod=1285002647008" rel="stylesheet" type="text/css" media="screen">  <link href="/common/css/workbench/jquery.autocomplete.css?last_mod=1285002647004" rel="stylesheet" type="text/css" media="screen">  <link href="/common/css/workbench/menu-search.css?last_mod=1285002647005" rel="stylesheet" type="text/css" media="screen">  <link href="/common/css/grid/simplegrid.css?last_mod=1285002647005" rel="stylesheet" type="text/css" media="screen">  <link href="/common/css/workbench/teams-workbench.css?last_mod=1285002647021" rel="stylesheet" type="text/css" media="screen">  <link href="/common/css/cooltreepro-spacing.css?last_mod=1285002647006" rel="stylesheet" type="text/css" media="screen">  <link href="/common/css/sste.css?last_mod=1467036088125" rel="stylesheet" type="text/css" media="screen">  <link href="/common/css/sst-icons.css?last_mod=1467036088054" rel="stylesheet" type="text/css" media="screen">  <link href="/common/css/dd-menu.css?last_mod=1467036088044" rel="stylesheet" type="text/css" media="screen">  <link href="/common/css/split-pane.css?last_mod=1520037019143" rel="stylesheet" type="text/css" media="screen">  <link href="/common/css/dropzone.css?last_mod=1525763964004" rel="stylesheet" type="text/css" media="screen">  <link href="/common/css/teams-ddattach.css?last_mod=1525763964015" rel="stylesheet" type="text/css" media="screen">  <link href="/common/css/teams-clean.css?last_mod=1427728449" rel="stylesheet" type="text/css" media="screen">  <link href="/common/css/teams-frontline.css?last_mod=1285002647024" rel="stylesheet" type="text/css" media="screen"> <style type="text/css"> body { background-color: #a79acd} </style> <!-- BEGIN TEMPLATE: headerClose -->  </head><!-- END TEMPLATE: headerClose --><!-- BEGIN TEMPLATE: openBodyTag --><body onload="initAll();" onunload="releaseAllEvents();" class=" " style=""><!-- END TEMPLATE: openBodyTag --><script>TeamsBlockUI.blockPageLite();window.onerror=function(error){setTimeout(function(){TeamsBlockUI.unblockPage();},1)};</script><!-- BEGIN TEMPLATE: teamsBusy -->    <div class="teams_busy" id="busy_top">
+        <div class="spinner spMedium spWhite fa fa-spinner"></div>
+        <span id="busy_meter"></span>
+    </div><!-- END TEMPLATE: teamsBusy --><!-- END START HTML --><!--BEGIN INFO HEADER TAG --><!--END INFO HEADER TAG --><!-- Start of BodyTag.doStartTag() -->
+ <div id="containerDiv" class="container">
+<div id="pageMessageDiv"><div class="message"><span class="info">Your session timed out after 30 minutes of inactivity. Please use the Close button and log in again.</span></div><div id="MsgBox" style="display:none;"><div class="message"><span class="error">System error occurred. Please try again. (<span id="dumpId"></span>)</span></div></div></div>
+<!-- End pageMessageDiv -->
+<div id="errMsgPop" class="hide" style="left:100px;top:100px;" tabindex="0"><div id="errMsgPopHandle" class="dragHandle">Unexpected Error<a class="close" onclick="winList['errMsgPop'].close()"><img src="/common/images/icons/close-white-24.png" alt="X"></a></div><div id="errMsgPopContent" class="dragContent"><div class="padded"><span class="error">System error occurred. Please try again. (<span id="jsonDumpId"></span>)</span></div></div></div><script language="JavaScript" type="text/javascript">Drag.init(document.getElementById("errMsgPopHandle"), document.getElementById("errMsgPop"),"hidePopup('errMsgPop')");</script>
+
+<div id="navigationElementsContainer" class="containerRelative singleTabNav">
+<div class="tabContainer">
+  <span id="Goodbye_TAB" class="tabsActive">Goodbye</span>
+
+</div><!-- End of DIV tabContainer -->
+</div><!-- End of DIV navigationElementsContainer -->
+  <div class="folder">
+
+<!-- End of BodyTag.doStartTag() -->
+<div class="panelContainer">
+		<h1></h1>
+		<div id="detailError" class="detail">
+			<div class="buttonContainer">
+				<button type="button" id="ok" onclick="window.close()" accesskey="C"><span class="buttonIcon fa fa-thumbs-o-up"></span><u>C</u>lose</button></div>
+		</div>
+	</div>
+
+<!-- Start of BodyTag.doEndTag() -->
+	  </div><!-- End of DIV folder -->
+</div><!-- End of DIV container -->
+<input id="dbgWin_NavBtn0" type="button" accesskey="+" style="width: 0px; height: 0px; border-width: 0px; display:none;" onclick="window.open('DumpConsole.jsp', '', 'status=1,scrollbars=1,resizable=1,width=800,height=600');" aria-label="Show Error Log">
+<input id="dbgWin_NavBtn1" type="button" accesskey="." style="width: 0px; height: 0px; border-width: 0px; display:none;" onclick="window.open('DumpConsole.jsp', '', 'status=1,scrollbars=1,resizable=1,width=800,height=600');" aria-label="Show Error Log">
+<input id="navBar_NavBtn" type="button" accesskey="n" style="width: 0px; height: 0px; border-width: 0px;" onclick="javascript:setFocusNav();" aria-label="Set Focus Navbar">
+<!-- End of BodyTag.doEndTag() Header -->
+<div id="bottomContainerDiv"></div><div id="alertDialog" class="hide" style="width: 400px; left: 0px; top: 0px;" tabindex="0"><div id="alertDialogHandle" class="dragHandle">Alert<a class="close" onclick="winList['alertDialog'].close()"><img src="/common/images/icons/close-white-24.png" alt="X"></a></div><div id="alertDialogContent" class="dragContent"><table align="center"><tbody><tr align="center"><td><div id="alertDialogText" align="center"></div></td></tr><tr align="center"><td><button id="alertDialogOk" onclick="winList['alertDialog'].close();return false;" accesskey="k"><span class="buttonIcon fa fa-thumbs-o-up"></span>O<u>k</u></button></td></tr></tbody></table></div></div><script language="JavaScript" type="text/javascript">Drag.init(document.getElementById("alertDialogHandle"), document.getElementById("alertDialog"));</script><div id="scanDialog" class="hide" style="width: 400px; left: 0px; top: 0px;" tabindex="0"><div id="scanDialogHandle" class="dragHandle">Scan<a class="close" onclick="winList['scanDialog'].close()"><img src="/common/images/icons/close-white-24.png" alt="X"></a></div><div id="scanDialogContent" class="dragContent">
+	<table class="simpleTable">
+		<tbody><tr>
+			<td colspan="3">Select Source:</td>
+		</tr>
+		<tr>
+			<td colspan="3"><select id="scanSourceSelect"></select></td>
+		</tr>
+		<tr>
+			<td><div class="teamsCheckbox" style="margin-right: 5px;"><input type="checkbox" id="scanShowUI"><label for="scanShowUI"></label></div>Show UI&nbsp;</td><td><div class="teamsCheckbox" style="margin-right: 5px;"><input type="checkbox" id="scanADF"><label for="scanADF"></label></div>AutoFeeder&nbsp;</td><td><div class="teamsCheckbox" style="margin-right: 5px;"><input type="checkbox" id="scanDuplex"><label for="scanDuplex"></label></div>Duplex</td>
+		</tr>
+		<tr>
+			<td>Pixel Type:</td><td colspan="2"><div class="teamsRadio" style="margin-right: 5px;"><input type="radio" id="BW" name="scanPixelType"><label for="BW"></label></div>B&amp;W <div class="teamsRadio" style="margin-right: 5px;"><input type="radio" id="Gray" name="scanPixelType"><label for="Gray"></label></div>Gray <div class="teamsRadio" style="margin-right: 5px;"><input type="radio" id="RGB" name="scanPixelType"><label for="RGB"></label></div>Color</td>
+		</tr>
+		<tr>
+			<td>Resolution:</td><td colspan="2"><select id="scanResolution"></select></td>
+		</tr>
+		<tr>
+			<td colspan="3"><div id="scanLog">&nbsp;</div></td>
+		</tr>
+		<tr>
+			<td colspan="3"><div id="scanErrorLog">&nbsp;</div></td>
+		</tr>
+	</tbody></table>
+	<div class="buttonContainerCenter">
+		<button id="scanPage" class="tdda-scan-page">Scan</button>
+		<button id="saveScannedPdf" class="tdda-save-pdf">Add As Attachment</button>
+		<button id="cancelScan" onclick="hidePopup('scanDialog');">Cancel</button>
+	</div> 
+</div></div><script language="JavaScript" type="text/javascript">Drag.init(document.getElementById("scanDialogHandle"), document.getElementById("scanDialog"));</script><div id="confirmDialog" class="hide" style="width: 400px; left: 0px; top: 0px;" tabindex="0"><div id="confirmDialogHandle" class="dragHandle">Confirmation<a class="close" onclick="winList['confirmDialog'].close()"><img src="/common/images/icons/close-white-24.png" alt="X"></a></div><div id="confirmDialogContent" class="dragContent"><form name="confirmDialogForm"><input type="hidden" name="submitForm" value=""><input type="hidden" name="enableWait" value=""></form><table align="center"><tbody><tr align="center"><td><div id="confirmDialogText" align="center"></div></td></tr><tr align="center"><td><button id="confirmDialogYes" onclick="submitForm(document.forms['confirmDialogForm'].submitForm.value,document.forms['confirmDialogForm'].enableWait.value);return true;" accesskey="y"><span class="buttonIcon fa fa-thumbs-o-up"></span><u>Y</u>es</button><button id="confirmDialogNo" onclick="winList['confirmDialog'].close();return false;" accesskey="n"><span class="buttonIcon fa fa-close"></span><u>N</u>o</button></td></tr></tbody></table></div></div><script language="JavaScript" type="text/javascript">Drag.init(document.getElementById("confirmDialogHandle"), document.getElementById("confirmDialog"));</script><div id="teamsPageFeedbackPopup" class="hide" style="width: 700px; left: 0px; top: 0px;" tabindex="0"><div id="teamsPageFeedbackPopupHandle" class="dragHandle">Send feedback to TEAMS by Prologic<a class="close" onclick="winList['teamsPageFeedbackPopup'].close()"><img src="/common/images/icons/close-white-24.png" alt="X"></a></div><div id="teamsPageFeedbackPopupContent" class="dragContent"><span id="teamsPageFeedbackSpanId"></span></div></div><script language="JavaScript" type="text/javascript">Drag.init(document.getElementById("teamsPageFeedbackPopupHandle"), document.getElementById("teamsPageFeedbackPopup"));</script>
+<form name="printPdfForm" target="_blank" method="post" action="https://austin.erp.frontlineeducation.com:443/common/HTMLToPDFServlet">
+	<input type="hidden" name="printData" value="">
+	<input type="hidden" name="printLandscape" value="false">
+</form>
+<div id="displayDialog" class="hide" style="width: 400px; left: 0px; top: 0px;" tabindex="0"><div id="displayDialogHandle" class="dragHandle">Information<a class="close" onclick="winList['displayDialog'].close()"><img src="/common/images/icons/close-white-24.png" alt="X"></a></div><div id="displayDialogContent" class="dragContent"><div id="displayDialogText" align="center"></div><div id="waitDialogProgressBarContainer"><table><tbody><tr><td width="100%"><div id="waitDialogProgressBar"></div></td><td><div id="waitDialogProgressBarTxt"></div></td></tr></tbody></table></div></div></div><script language="JavaScript" type="text/javascript">Drag.init(document.getElementById("displayDialogHandle"), document.getElementById("displayDialog"));</script><div id="editorDialog" class="hide" style="width: 400px; left: 0px; top: 0px;" tabindex="0"><div id="editorDialogHandle" class="dragHandle">Editor<a class="close" onclick="winList['editorDialog'].close()"><img src="/common/images/icons/close-white-24.png" alt="X"></a></div><div id="editorDialogContent" class="dragContent"><input type="hidden" id="editorReferenceHolder" value=""><table align="center" width="100%"><tbody><tr align="center"><td><textarea id="editorTextArea" rows="13" onkeyup="TrackCount(this,'editorTextAreaCount',null)" onkeypress="LimitText(this,null)"></textarea></td></tr><tr align="right"><td id="counterHide" style="display:none;">Characters remaining: <input type="text" name="editorTextAreaCount" id="editorTextAreaCount" readonly="" disabled="" tabindex="0" size="5"> <font size="-2"><i id="editorTextAreaMaxDisp"> ( null max)</i><input type="hidden" name="editorTextAreaMax" readonly="" size="3" id="editorTextAreaMax"> </font></td></tr><tr align="center"><td><button id="editorDialogSave" onclick="document.getElementById(document.getElementById('editorReferenceHolder').value).value=document.getElementById('editorTextArea').value;saveFromEditorToTextArea();winList['editorDialog'].close();return false;" accesskey="v"><span class="buttonIcon fa fa-save"></span>Sa<u>v</u>e</button><button id="editorDialogCancel" onclick="winList['editorDialog'].close();return false;" accesskey="n"><span class="buttonIcon fa fa-close"></span>Ca<u>n</u>cel</button></td></tr></tbody></table></div></div><script language="JavaScript" type="text/javascript">Drag.init(document.getElementById("editorDialogHandle"), document.getElementById("editorDialog"),"resetEditor()");</script><!-- -----= Start of Footer =----- -->
+<script type="text/javascript">var RCMenuHandler = {
+	rcMenu : null,
+	init   : function (optionsArray, element)
+	         {
+	         	var observedElement = ( element !== undefined ? element : document.getElementsByTagName("body")[0] );	         
+	         	this.rcMenu = new RCMenu(optionsArray, observedElement);
+	         	
+	         	this.rcMenu.activate = function(evt)
+				{
+					RCMenu.activate(evt, RCMenuHandler.rcMenu);
+				}
+				
+				this.rcMenu.show = function(evt)
+				{
+					return RCMenu.show(evt, RCMenuHandler.rcMenu);
+				}
+				
+				this.rcMenu.mouseDown = function(evt)
+				{
+					return RCMenu.mouseDown(evt, RCMenuHandler.rcMenu);
+				}
+				
+				this.rcMenu.itemClicked = function(menuItem)
+				{
+					RCMenu.itemClicked(menuItem, RCMenuHandler.rcMenu);
+				}
+				
+				this.rcMenu.deactivate = function()
+				{
+					RCMenu.deactivate(RCMenuHandler.rcMenu);
+				}				
+	         	
+	         	RCMenuHandler.rcMenu.make("RCMenuHandler");
+	         	observedElement = null;
+	      },
+	 completeInit : function()
+			 {
+			   RCMenuHandler.init([new RCMenuItem("View Source", "viewSource()", ""),
+			   new RCMenuItem("Live Source", "dbg(document.documentElement.innerHTML,true);", ""),
+			   new RCMenuItem("Print", "if (shouldPrint()) {window.print() }else {alert('Please use local Print button instead');}", ""),
+			   new RCMenuItem("PrtScn Portrait", "if (shouldPrintScreen()) {printScreen(false);} else {alert('Please use local Print button instead');}", ""),
+			   new RCMenuItem("Enable DB Column Info", "if(typeof fieldNameMap == 'undefined') { dbColumnNamesForInputTags(); }", "")]);
+			 }
+}
+RCMenuInitFunctions.push(RCMenuHandler.completeInit);</script>
+	<div id="asyncBusyDiv" class="asyncBusy">Busy...</div>
+<script type="text/javascript">
+function logLatency() {
+  try {
+    $.post("/common/LatencyLogger", { host_ip: "172.17.0.2" , method: "GET", user_id: "10181235", session: "F2733D3450EE00CCF8719D0385A2C44C", sys_time: "1797284852251", action: "common/EntryPointInvalidSessionAction", client_ip: "192.107.136.110" } );
+  } catch ( e ) {
+    //alert(e);
+  }
+}
+</script>
+
+<div class="fullscreen" style="display: none;"></div><div id="RCMenuHandlerDiv" class="rcMenu" style="top: 226px; visibility: hidden; left: 676px;"><a id="RCMenuHandlerItem0" href="#" clicktext="viewSource()" onclick="RCMenuHandler.rcMenu.itemClicked(this)">View Source</a><a id="RCMenuHandlerItem1" href="#" clicktext="dbg(document.documentElement.innerHTML,true);" onclick="RCMenuHandler.rcMenu.itemClicked(this)">Live Source</a><a id="RCMenuHandlerItem2" href="#" clicktext="if (shouldPrint()) {window.print() }else {alert('Please use local Print button instead');}" onclick="RCMenuHandler.rcMenu.itemClicked(this)">Print</a><a id="RCMenuHandlerItem3" href="#" clicktext="if (shouldPrintScreen()) {printScreen(false);} else {alert('Please use local Print button instead');}" onclick="RCMenuHandler.rcMenu.itemClicked(this)">PrtScn Portrait</a><a id="RCMenuHandlerItem4" href="#" clicktext="if(typeof fieldNameMap == 'undefined') { dbColumnNamesForInputTags(); }" onclick="RCMenuHandler.rcMenu.itemClicked(this)">Enable DB Column Info</a></div><a class="scrollToTop fa fa-chevron-up" style="cursor: pointer; display: none; position: fixed; right: 20px; bottom: 20px;"></a></body>
